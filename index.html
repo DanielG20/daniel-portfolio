@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;500;600;700&family=Saira+Semi+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+  <div class="topo-bg topo-fixed" aria-hidden="true"><canvas class="topo-layer topo-a"></canvas><canvas class="topo-layer topo-b"></canvas></div>
+
+  <main class="container">
+
+    <header class="navbar">
+        <div class="logo">
+          <span class="logo-badge">20</span>
+          <div class="logo-text">
+            <span class="logo-name">DANIEL</span><span class="logo-dot">PORTOFOLIO</span>
+          </div>
+        </div>
+        <nav class="nav-links">
+            <a href="#about">Profile</a>
+            <a href="#experiences">Experiences</a>
+            <a href="#projects">Projects</a>
+        </nav>
+        <a href="#footer" class="contact-btn desktop-only">Get In Touch</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about" class="mobile-nav-link">Profile</a>
+      <a href="#experiences" class="mobile-nav-link">Experiences</a>
+      <a href="#projects" class="mobile-nav-link">Projects</a>
+      <a href="#footer" class="mobile-nav-link">Get In Touch</a>
+    </div>
+
+    <header class="hero">
+      <div class="hero-diagonal" aria-hidden="true"></div>
+      <div class="hero-bg-word" aria-hidden="true">PORTOFOLIO</div>
+      <div class="hero-carbon" aria-hidden="true"></div>
+
+      <div class="hero-grid hero-grid--split">
+        <div class="hero-left">
+            <p class="hero-small"><span class="status-light live"></span>Welcome to My Portfolio</p>
+            <h1 class="hero-name">DANIEL<span class="hero-number">#20</span></h1>
+            <p class="hero-tagline">ALWAYS LEARNING</p>
+        </div>
+        <div class="hero-center">
+          <div class="driver-frame" id="driverFrame">
+            <img src="assets/DriverFaceCutout.png" alt="Daniel" class="driver-face">
+            <img src="assets/DriverPortraitCutout.png" alt="Daniel as an F1 driver" class="driver-helmet" id="driverHelmet">
+            <div class="scan-hint" id="scanHint">Civilian Mode</div>
+          </div>
+        </div>
+        <div class="hero-right">
+            <p class="hero-description kinetic" data-kinetic>
+                <span class="kt-line">Information Systems Student.</span>
+                <span class="kt-line">I build <span class="kt-rotate" data-words="web apps|dashboards|ERP solutions|automations|data models">web apps</span> that make everyday work easier.</span>
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">[ Enter Projects ]</a>
+                <a href="assets/Daniel_Gouwardi_CV.pdf" download class="secondary-btn">[ Download CV ]</a>
+            </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="ticker-strip" aria-hidden="true">
+      <div class="ticker-track">
+        <span>ALWAYS LEARNING</span><span class="ticker-dot">&bull;</span>
+        <span>AI ENTHUSIAST</span><span class="ticker-dot">&bull;</span>
+        <span>SYSTEM DEVELOPER</span><span class="ticker-dot">&bull;</span>
+        <span>FULLSTACK LARAVEL</span><span class="ticker-dot">&bull;</span>
+        <span>ERP ENTHUSIAST</span><span class="ticker-dot">&bull;</span>
+        <span>ALWAYS LEARNING</span><span class="ticker-dot">&bull;</span>
+        <span>AI ENTHUSIAST</span><span class="ticker-dot">&bull;</span>
+        <span>SYSTEM DEVELOPER</span><span class="ticker-dot">&bull;</span>
+        <span>FULLSTACK LARAVEL</span><span class="ticker-dot">&bull;</span>
+        <span>ERP ENTHUSIAST</span><span class="ticker-dot">&bull;</span>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="about-wrapper reveal">
+        <div class="about-bg-word" aria-hidden="true">#20</div>
+        <div class="about-left">
+          <p class="about-kicker"><span class="status-light live"></span>Driver Profile &middot; Car #20</p>
+          <h3>Profile</h3>
+          <p class="about-tagline">ERP &middot; Data &middot; Systems</p>
+          <p class="about-text kinetic" data-kinetic>
+            Information Systems student at Universitas Multimedia Nusantara
+            with an ERP concentration. I combine SAP and business process
+            knowledge with Python, SQL and Tableau to build analyses and
+            dashboards that support real decisions.
+          </p>
+          <div class="about-pills">
+            <span>ERP / SAP</span><span>Data Analysis</span><span>Business Intelligence</span><span>System Development</span>
+          </div>
+        </div>
+        <div class="tools-section">
+          <div class="tools-label"><div class="tools-dot"></div>Telemetry: Systems Onboard</div>
+          <div class="tools-grid">
+            <div class="tool-card"><span class="tool-icon"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"/></svg></span><span class="tool-name">Python</span></div>
+            <div class="tool-card"><span class="tool-icon"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z"/></svg></span><span class="tool-name">SQL (MySQL)</span></div>
+            <div class="tool-card"><span class="tool-icon"><i class="fa-solid fa-chart-column" aria-hidden="true"></i></span><span class="tool-name">Tableau</span></div>
+            <div class="tool-card"><span class="tool-icon"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M0 6.064v11.872h12.13L24 6.064zm3.264 2.208h.005c.863.001 1.915.245 2.676.633l-.82 1.43c-.835-.404-1.255-.442-1.73-.467-.708-.038-1.064.215-1.069.488-.007.332.669.633 1.305.838.964.306 2.19.715 2.377 1.9L7.77 8.437h2.046l2.064 5.576-.007-5.575h2.37c2.257 0 3.318.764 3.318 2.519 0 1.575-1.09 2.514-2.936 2.514h-.763l-.01 2.094-3.588-.003-.25-.908c-.37.122-.787.189-1.23.189-.456 0-.885-.071-1.263-.2l-.358.919-2 .006.09-.462c-.029.025-.057.05-.087.074-.535.43-1.208.629-2.037.644l-.213.002a5.075 5.075 0 0 1-2.581-.675l.73-1.448c.79.467 1.286.572 1.956.558.347-.007.598-.07.761-.239a.557.557 0 0 0 .156-.369c.007-.376-.53-.553-1.185-.756-.531-.164-1.135-.389-1.606-.735-.559-.41-.825-.924-.812-1.65a1.99 1.99 0 0 1 .566-1.377c.519-.537 1.357-.863 2.363-.863zm10.597 1.67v1.904h.521c.694 0 1.247-.23 1.248-.964 0-.709-.554-.94-1.248-.94zm-5.087.767l-.748 2.362c.223.085.481.133.757.133.268 0 .52-.047.742-.126l-.736-2.37z"/></svg></span><span class="tool-name">SAP S/4HANA &amp; SAC</span></div>
+            <div class="tool-card"><span class="tool-icon"><i class="fa-solid fa-file-excel" aria-hidden="true"></i></span><span class="tool-name">Excel</span></div>
+            <div class="tool-card"><span class="tool-icon"><svg aria-hidden="true" fill="currentColor" role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M7.157 22.201A1.784 1.799 0 0 1 5.374 24a1.784 1.799 0 0 1-1.784-1.799 1.784 1.799 0 0 1 1.784-1.799 1.784 1.799 0 0 1 1.783 1.799zM20.582 1.427a1.415 1.427 0 0 1-1.415 1.428 1.415 1.427 0 0 1-1.416-1.428A1.415 1.427 0 0 1 19.167 0a1.415 1.427 0 0 1 1.415 1.427zM4.992 3.336A1.047 1.056 0 0 1 3.946 4.39a1.047 1.056 0 0 1-1.047-1.055A1.047 1.056 0 0 1 3.946 2.28a1.047 1.056 0 0 1 1.046 1.056zm7.336 1.517c3.769 0 7.06 1.38 8.768 3.424a9.363 9.363 0 0 0-3.393-4.547 9.238 9.238 0 0 0-5.377-1.728A9.238 9.238 0 0 0 6.95 3.73a9.363 9.363 0 0 0-3.394 4.547c1.713-2.04 5.004-3.424 8.772-3.424zm.001 13.295c-3.768 0-7.06-1.381-8.768-3.425a9.363 9.363 0 0 0 3.394 4.547A9.238 9.238 0 0 0 12.33 21a9.238 9.238 0 0 0 5.377-1.729 9.363 9.363 0 0 0 3.393-4.547c-1.712 2.044-5.003 3.425-8.772 3.425Z"/></svg></span><span class="tool-name">Jupyter</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <section id="experiences" class="section">
+      <h2 class="reveal">Experiences</h2>
+      <div class="slider reveal">
+
+        <div class="slide active">
+          <img src="assets/BankSumut.jpeg" alt="">
+          <div class="slide-content">
+            <h3>BI Analyst Intern, Bank Sumut</h3>
+            <p>Analyzed business processes and developed an internal web application to automate and digitalize credit administration workflows at PT. Bank Pembangunan Daerah Sumatera Utara.</p>
+            <span>2026</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="assets/exp4.jpg" alt="">
+          <div class="slide-content">
+            <h3>OMB UMN 2025</h3>
+            <p>Managed social media and internal communications for OMB UMN 2025, ensuring consistent messaging across platforms. Collaborated cross-functionally with Design and Web teams to implement innovative information delivery strategies for freshmen.</p>
+            <span>2025</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="assets/exp3.jpg" alt="">
+          <div class="slide-content">
+            <h3>OMB UMN 2024</h3>
+            <p>Mentored freshmen on campus life and university transitions, while overseeing the safety and well-being of an assigned student group. Delivered orientation materials and provided hands-on support during all event activities.</p>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="assets/exp1.jpg" alt="">
+          <div class="slide-content">
+            <h3>DISCO XI</h3>
+            <p>Managed event security and participant safety, coordinated transportation logistics, and oversaw vehicle inspections and security checks.</p>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="assets/exp2.jpg" alt="">
+          <div class="slide-content">
+            <h3>FUNSPORT</h3>
+            <p>Coordinated competitive events as the Mobile Legends lead, developed official rules to ensure fair play, and managed technical briefings for seamless execution.</p>
+            <span>2024</span>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="assets/exp5.jpg" alt="">
+          <div class="slide-content">
+            <h3>Sekolah Dhammasavana</h3>
+            <p>Responsible for inputting and maintaining accurate of academic community data at Dhammasavana School.</p>
+            <span>2023</span>
+          </div>
+        </div>
+
+        <button id="prev">&#10094;</button>
+        <button id="next">&#10095;</button>
+        <div class="dots"></div>
+      </div>
+    </section>
+
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+
+
+      <h2 class="reveal">Projects</h2>
+
+      <div class="timeline">
+        <div class="tl-line" aria-hidden="true"><span class="tl-line-fill"></span></div>
+        <article class="tl-item tl-left reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2026</span>
+            <h3>Waiting List System, Kedai Kopi Keluarga</h3>
+            <p>A live waiting list and table management system for a two-location cafe, with a table map and per-table time limits.</p>
+            <div class="project-tags"><span>Laravel</span><span>MySQL</span><span>VPS Deployment</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open Kedai Kopi Keluarga screenshots" data-photos="1">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/KedaiKopi.jpg" alt="Kedai Kopi Keluarga screenshot 1" style="--i:0" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>1</b>Screenshot</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+        <article class="tl-item tl-right reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2026</span>
+            <h3>Rakanaya Studio Company Profile</h3>
+            <p>A freelance company profile site built around bold color and a curated project showcase.</p>
+            <div class="project-tags"><span>HTML/CSS</span><span>JavaScript</span><span>Bootstrap</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open Rakanaya Studio Company Profile screenshots" data-photos="1">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/Rakanaya Studio.png" alt="Rakanaya Studio Company Profile screenshot 1" style="--i:0" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>1</b>Screenshot</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+        <article class="tl-item tl-left reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2025</span>
+            <h3>Climate Impact Dashboard</h3>
+            <p>A Tableau dashboard forecasting global crop yield and temperature through 2029.</p>
+            <div class="project-tags"><span>Tableau</span><span>Forecasting</span><span>Data Viz</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open Climate Impact Dashboard screenshots" data-photos="1">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/ClimateImpact.png" alt="Climate Impact Dashboard screenshot 1" style="--i:0" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>1</b>Screenshot</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+        <article class="tl-item tl-right reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2025</span>
+            <h3>Diabetic Retinopathy Detection</h3>
+            <p>A deep learning model that detects diabetic retinopathy from retinal images, deployed as a Streamlit web app.</p>
+            <div class="project-tags"><span>Python</span><span>TensorFlow</span><span>Streamlit</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open Diabetic Retinopathy Detection screenshots" data-photos="3">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/DR_Retina.jpg" alt="Diabetic Retinopathy Detection screenshot 1" style="--i:0" loading="lazy"><img src="assets/DR_SizeDistribution.jpg" alt="Diabetic Retinopathy Detection screenshot 2" style="--i:1" loading="lazy"><img src="assets/DR_Heatmap.jpg" alt="Diabetic Retinopathy Detection screenshot 3" style="--i:2" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>3</b>Screenshots</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+        <article class="tl-item tl-left reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2025</span>
+            <h3>Urban Heat Island Prediction</h3>
+            <p>Regression models that predict the Urban Heat Island index across New York City using weather and location data.</p>
+            <div class="project-tags"><span>Python</span><span>scikit-learn</span><span>XGBoost</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open Urban Heat Island Prediction screenshots" data-photos="3">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/UHI_Prediction.jpg" alt="Urban Heat Island Prediction screenshot 1" style="--i:0" loading="lazy"><img src="assets/UHI_Heatmap.jpg" alt="Urban Heat Island Prediction screenshot 2" style="--i:1" loading="lazy"><img src="assets/UHI_Distribution.jpg" alt="Urban Heat Island Prediction screenshot 3" style="--i:2" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>3</b>Screenshots</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+        <article class="tl-item tl-right reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2025</span>
+            <h3>LogiCount</h3>
+            <p>A desktop app that automates CBM calculations and currency conversion for importers.</p>
+            <div class="project-tags"><span>.NET</span><span>CBM Calculation</span><span>Automation</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open LogiCount screenshots" data-photos="1">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/LogiCount.png" alt="LogiCount screenshot 1" style="--i:0" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>1</b>Screenshot</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+        <article class="tl-item tl-left reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2024</span>
+            <h3>CO2 Emission Analysis, Canada</h3>
+            <p>Analysis of 27,000 vehicle records from 1995 to 2023 to find what drives CO2 emissions, with regression and ARIMA forecasting.</p>
+            <div class="project-tags"><span>Python</span><span>Pandas</span><span>ARIMA</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open CO2 Emission Analysis, Canada screenshots" data-photos="3">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/CO2_Scatter.jpg" alt="CO2 Emission Analysis, Canada screenshot 1" style="--i:0" loading="lazy"><img src="assets/CO2_Forecast.jpg" alt="CO2 Emission Analysis, Canada screenshot 2" style="--i:1" loading="lazy"><img src="assets/CO2_Regression.jpg" alt="CO2 Emission Analysis, Canada screenshot 3" style="--i:2" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>3</b>Screenshots</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+        <article class="tl-item tl-right reveal">
+          <span class="tl-node" aria-hidden="true"></span>
+          <div class="tl-content">
+            <span class="tl-year">2024</span>
+            <h3>Community Residence Website</h3>
+            <p>A residential platform combining a neighbor-to-neighbor marketplace with a community forum.</p>
+            <div class="project-tags"><span>HTML/CSS</span><span>JavaScript</span><span>Front-End</span></div>
+          </div>
+          <div class="tl-media">
+            <button class="folder" type="button" aria-label="Open Community Residence Website screenshots" data-photos="1">
+              <span class="folder-back"></span>
+              <span class="folder-photos"><img src="assets/comres.png" alt="Community Residence Website screenshot 1" style="--i:0" loading="lazy"></span>
+              <span class="folder-front">
+                <span class="folder-count"><b>1</b>Screenshot</span>
+                <span class="folder-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer" class="footer">
+      <div class="footer-inner">
+
+        <div class="footer-top">
+          <div class="footer-brand">
+            <p class="footer-eyebrow">Get In Touch</p>
+            <h2>Pit Stop.<br>Contact Request.</h2>
+            <p>I'm always open to discussing new opportunities,<br>collaborations, or just a friendly chat.</p>
+            <a href="mailto:d2.gouwardi@email.com" class="pull-in-btn">[ Pull In ]</a>
+          </div>
+
+          <div class="footer-contacts">
+            <div class="footer-contact-item reveal">
+              <div class="footer-icon-wrap">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <span class="footer-contact-label">Email</span>
+                <a href="mailto:d2.gouwardi@email.com">d2.gouwardi@email.com</a>
+              </div>
+            </div>
+
+            <div class="footer-contact-item reveal">
+              <div class="footer-icon-wrap">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <span class="footer-contact-label">Phone</span>
+                <a href="https://wa.me/6285156121926" target="_blank">+62 851 5612 1926</a>
+              </div>
+            </div>
+
+            <div class="footer-contact-item reveal">
+              <div class="footer-icon-wrap">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <span class="footer-contact-label">Location</span>
+                <span class="footer-contact-value">Tangerang, Indonesia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+          <div class="footer-socials">
+            <a href="https://linkedin.com/in/daniel-gouwardi" target="_blank" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://instagram.com/danielgouwardi_" target="_blank" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </div>
+          <p class="footer-copy">© 2025 Daniel. Built with intention.</p>
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ===== F1 MASCOTS: two cars driving across the screen, chatting ===== -->
+  <div class="f1-mascot f1-mascot--one" id="f1Mascot1" aria-hidden="true">
+    <div class="f1-speech" id="f1Speech1"></div>
+    <img src="assets/F1CarNavy.png" alt="" class="f1-car">
+  </div>
+
+  <div class="f1-mascot f1-mascot--two" id="f1Mascot2" aria-hidden="true">
+    <div class="f1-speech" id="f1Speech2"></div>
+    <img src="assets/F1CarWhite.png" alt="" class="f1-car">
+  </div>
+
+  <script src="main.js" defer></script>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="Previous">&#10094;</button>
+    <img alt="">
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="Next">&#10095;</button>
+    <p class="lightbox-caption"></p>
+  </div>
+
+</body>
+</html>
